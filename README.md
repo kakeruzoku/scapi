@@ -3,7 +3,6 @@
 [![PyPI download month](https://img.shields.io/pypi/dm/scapi.svg)](https://pypi.python.org/pypi/scapi/)
 [![Crowdin](https://badges.crowdin.net/scapi/localized.svg)](https://crowdin.com/project/scapi)
 
-
 # scapi
 
 ## 特徴
@@ -14,10 +13,16 @@
 - オープンソース
 
 # インストール
-`pip install -U scapi`
 
-3.0.0は現在開発中です。 wikiページは: https://scapipy.readthedocs.io/ja/latest/
+`pip install -U scapi`
 
 Wikiページ: https://scapi.kakeru.f5.si
 
-公式Scratchフォーラム: https://scratch.mit.edu/discuss/topic/800025/
+## 開発環境
+
+[uv](https://docs.astral.sh/uv/getting-started/installation/) をインストールした後、
+リポジトリ内で次のコマンドを実行します。
+
+```sh
+uv sync
+```
